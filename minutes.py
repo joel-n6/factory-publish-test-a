@@ -1,8 +1,10 @@
 import sys
 
+MINUTES_PER_HOUR = 60
+
 
 def rounded_hours(minutes):
-    return (minutes + 59) // 60
+    return (minutes + MINUTES_PER_HOUR - 1) // MINUTES_PER_HOUR
 
 
 def main():
